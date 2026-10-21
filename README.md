@@ -22,7 +22,7 @@ I bridge the gap between heavy predictive mathematics and full-stack engineering
 * `Data Pipelines` `Feature Architecture` `Statistical Analysis` `Data Wrangling (Pandas/NumPy)` 
 
 **Software Engineering & Web**
-* `Java` `JavaScript (ES6+)` `Enterprise Backends` `Frontend (HTML/CSS)`
+* `Java` `Python` `Enterprise Backends` `Frontend (HTML/CSS)`
 
 **Deployment & MLOps**
 * `Model Deployment (FastAPI)` `Git / Version Control` `REST APIs` `Jupyter Environments`
