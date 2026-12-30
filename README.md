@@ -8,21 +8,21 @@ I bridge the gap between heavy predictive mathematics and full-stack engineering
 
 ### 🧠 Core Focus & Current Builds
 * **Predictive Architecture:** Currently engineering an End-to-End Demand Forecaster for Olist (E-commerce) using XGBoost, focusing on rigorous feature engineering, chronological splitting, and noise handling.
-* **Applied Gen AI:** Architecting production-ready RAG systems with strict evaluation metrics and error handling.
-* **Full-Stack Integration:** Leveraging my Web Development and Java background to build robust, interactive frontends and enterprise backends for machine learning pipelines.
+* **Applied Gen AI:** Architecting production-ready RAG systems and Agents with strict evaluation metrics and error handling.
+* **Full-Stack Integration:** Leveraging my Web Development and Python to build robust, interactive frontends and enterprise backends for machine learning pipelines and Ai Systems.
 
 ---
 
 ### 🛠️ Technical Capabilities
 
 **Applied AI & Machine Learning**
-* `Python` `Machine & Deep Learning` `Generative AI & LLMs` `RAG Systems` `NLP`
+* `Python` `Machine & Deep Learning` `Generative AI & LLMs` `RAG Systems` `Ai Agents` `NLP`
 
 **Data Architecture & Engineering**
 * `Data Pipelines` `Feature Architecture` `Statistical Analysis` `Data Wrangling (Pandas/NumPy)` 
 
 **Software Engineering & Web**
-* `Java` `Python` `Enterprise Backends` `Frontend (HTML/CSS)`
+* `Python` `Enterprise Backends` `Frontend (HTML/CSS/Streamlit)`
 
 **Deployment & MLOps**
 * `Model Deployment (FastAPI)` `Git / Version Control` `REST APIs` `Jupyter Environments`
