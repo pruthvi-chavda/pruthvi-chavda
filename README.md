@@ -1,6 +1,6 @@
 # Hi, I'm Pruthvi Chavda 🚀
 
-**Translating operational chaos into mathematical certainty. Applied AI & ML Engineer specializing in tabular predictive modeling, feature architecture, and context-aware RAG systems. I write code that solves actual business friction.**
+**Translating operational chaos into mathematical certainty. Applied AI & ML Engineer specializing in tabular predictive modeling, feature architecture, and context-aware RAG systems and Agent Development. I write code that solves actual business friction.**
 
 I bridge the gap between heavy predictive mathematics and full-stack engineering. My background in operations management ensures that the models I build are not just theoretically accurate, but practically deployable to solve real-world bottlenecks.
 
