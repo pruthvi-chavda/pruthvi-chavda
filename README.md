@@ -9,7 +9,7 @@ Final-year AI & ML student building LangGraph agents, prompt-cached LLM systems,
 ### Featured Systems
 
 - **PaySetu UPI Helpdesk Bot**  | ([Repo](https://github.com/pruthvi-chavda/pay-setu)) **Live Demo:** [Live Demo](https://paysetu-helpdesk.onrender.com/) *(Render free-tier instance sleeps after 15 minutes of inactivity; the first cold request takes ~50s to wake up.)*
-  - **Stack:** Python, OpenAI Python SDK, PyYAML, LangSmith, FastAPI, Pydantic, Groq API, pytest, Vanilla HTML5, CSS3, JavaScript,
+  - **Stack:** Python, FastAPI, OpenAI SDK, Groq API, Pydantic v2, PyYAML, LangSmith, pytest, HTML/CSS/JS, Render
   - Prompt-cached FastAPI helpdesk over 36 versioned policies using the OpenAI SDK and Groq (`gpt-oss-120b` with monotonic `429` cooldown failover to `gpt-oss-20b`), deterministic XML escaping, citation allowlist guardrails, live INR/USD cost telemetry, and a single-file Vanilla HTML/CSS/JS frontend.
   - Benchmarked on 25 queries: 24/25 (96%) strict factual accuracy, 25/25 (100%) exact citations and prompt-injection resistance, 636.9 ms overall mean latency (₹0.1741/query, 58.9% of total prompt tokens cached across 15/25 warm hits), and 6 offline `pytest` unit tests.
   - Warm cache impact (15/25 hits): 98.2% mean prefix reuse cut latency from 853.5 ms (cold) to 492.5 ms (warm) and reduced per-query cost on `120b` by 44.7% (₹0.2445 cold to ₹0.1353 warm; ₹1.67 saved on a ₹4.35 total run, 27.7% overall bill reduction).
